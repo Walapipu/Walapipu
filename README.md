@@ -20,8 +20,5 @@ I built an interactive 3D globe that shows where a traveller has been and how of
 
 [Read the project overview](https://github.com/Walapipu/Crackable-iOS#readme)
 
-## Experience
-
-At OCBC, I developed an interactive 3D avatar for the Whole of Wealth app using Three.js and worked on iOS integration in Swift. At the Civil Aviation Authority of Singapore, I built Tableau dashboards that reduced weekly reporting time by 80%.
 
 [LinkedIn](https://www.linkedin.com/in/yi-heng-su/) · [Public repositories](https://github.com/Walapipu?tab=repositories)
