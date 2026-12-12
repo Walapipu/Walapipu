@@ -8,7 +8,7 @@ Which vessel should carry a cargo when the most profitable voyage leaves another
 
 - **Operations research** — Compare vessel assignments by cargo coverage and financial contribution.
 - **Analytics** — Break down daily earnings, fuel costs and time in port with interactive charts.
-- **AI** — Use validated Python tools to answer freight questions with calculated figures.
+- **[Ask Shippy](https://github.com/Walapipu/voyage-decision-support#ask-shippy)** — I built a conversational assistant that ranks replacement vessels, shows the cost of each change and reoptimises the fleet when a planner selects an option. It also handles plain-language assignment rules and uses an LLM to explain trade-offs.
 
 [Explore the project](https://github.com/Walapipu/voyage-decision-support#readme) · [Read the optimiser](https://github.com/Walapipu/voyage-decision-support/blob/main/voyage/plan.py) · [See the validation tests](https://github.com/Walapipu/voyage-decision-support/blob/main/tests/test_engine.py)
 
