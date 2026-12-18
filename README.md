@@ -1,6 +1,6 @@
 # Su Yi Heng
 
-I study Business Analytics and Operations Research at the Singapore University of Technology and Design. I build freight planning tools in Python and interactive iPhone apps in Swift.
+I study Business Analytics and Operations Research and Supply Chain Management at Singapore University of Technology and Design. I build freight planning tools in Python and interactive iPhone apps in Swift.
 
 ## [KingFish · Freight decision planner](https://github.com/Walapipu/voyage-decision-support)
 
